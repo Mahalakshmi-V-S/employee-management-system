@@ -1,0 +1,559 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.styled-table {
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  min-width: 600px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.styled-table thead tr {
+  background-color: #009879;
+  color: #ffffff;
+  text-align: left;
+  font-weight: bold;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #e0f2f1;
+}
+
+/* Full screen container */
+.container {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  background-color: #f5f7fa;
+}
+
+/* Make table use full width */
+.styled-table {
+  width: 100%;
+}
+
+/* 🌿 Page background */
+.container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #e8f5e9, #f1fff3);
+  font-family: Arial, sans-serif;
+}
+
+/* 🟩 Form box styling */
+.form-box {
+  background: #ffffff;
+  padding: 20px;
+  width: 90%;          /* 👈 already 100% irundhaa kammi pannu */
+  max-width: 2200px;   /* 👈 control width */
+  margin: 0 auto 40px; /* 👈 center align */
+  border-collapse: collapse;
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.form-box input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Input focus */
+.form-box input:focus {
+  border-color: #009879;
+}
+
+/* Button */
+.form-box button {
+  padding: 10px 18px;
+  background-color: #009879;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background-color: #007f67;
+}
+
+/* 🟢 Table styling */
+.styled-table {
+  width: 98%;
+  margin: 20px auto;   /* 👈 THIS gives side gap */
+  border-radius: 8px;  /* 👈 rounded corners */
+  overflow: hidden;    /* 👈 corner clip */
+  background: white;
+}
+
+
+/* Table header */
+.styled-table thead {
+  background-color: #009879;
+  color: white;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;   /* 🔥 column & row lines */
+  text-align: left;
+}
+
+/* Zebra rows */
+.styled-table tbody tr:nth-child(even) {
+  background-color: #f3fdf8;
+}
+
+/* Hover effect */
+.styled-table tbody tr:hover {
+  background-color: #e0f2f1;
+}
+
+/* Action buttons inside table */
+.styled-table button {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  border: 1px solid #999;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #009879;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background-color: #007f65;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #fb7465;
+}
+/* REMOVE horizontal scroll */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.table-title {
+  margin: 20px 0 10px 20px;
+  font-weight: 700;
+  font-size: 36px; 
+}
+
+/* MAIN LAYOUT */
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* LEFT SIDEBAR */
+.sidebar {
+  width: 220px;
+  background-color: #0a8f72;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* LOGO */
+.logo {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* MENU BUTTONS */
+/* MENU BASE (white box already exists in your CSS) */
+.menu {
+  position: relative;
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  background: white;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  color: #0c0c0c;
+  font-weight: 800;
+  font-size: 40x; 
+}
+
+/* ACTIVE DOT — OUTSIDE THE BOX */
+.menu.active::before {
+  content: "";
+  position: absolute;
+  left: -12px;          /* 👈 pushes dot OUTSIDE box */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: white;
+  
+}
+
+
+.menu:hover {
+  background: #e6f7f3;
+}
+
+/* RIGHT CONTENT */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* LAYOUT */
+.layout{
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* HAMBURGER */
+.hamburger{
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1001;
+  cursor: pointer;
+}
+
+.hamburger span{
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: black;
+  margin: 5px 0;
+}
+.hamburger.active span {
+  background-color: white;
+}
+
+
+/* SIDEBAR */
+.sidebar{
+  width: 250px;
+  background: #0a9b7a;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0px;     /* 🔴 hidden */
+  transition: 0.3s;
+  padding-top: 60px;
+}
+
+.sidebar.open{
+  left: 0;          /* 🟢 visible */
+}
+
+.sidebar.closed{
+  left: -260px;
+}
+
+/* CONTENT */
+.content{
+  flex: 1;
+  width: 100%;
+  margin-left: 0;   /* 🔥 THIS removes extra left space */
+  padding: 20px;
+  transition: 0.3s;
+}
+
+/* When menu open */
+.layout.menu-open .content{
+  margin-left: 260px;
+}
+
+/* LOGIN PAGE */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0a9d7e, #16c79a);
+}
+
+/* LOGIN PAGE CENTER */
+.login-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.login-card {
+  background: white;
+  width: 360px;
+  padding: 10px 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-title {
+  color: #059669;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  background: #059669;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-card h2,
+.signup-card h2 {
+  color:#0aa37f;
+  font-size: 30px;
+
+}
+
+.login-card button:hover {
+  background: #047857;
+}
+
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 250px; /* sidebar width */
+  height: 60px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  padding: 0 20px;
+  background: #ffffff;
+  z-index: 1000;
+}
+
+
+/* Logout button style */
+.logout-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Push content below top bar */
+.content {
+  padding-top: 60px;
+}
+
+/* Shared input + select styling */
+/* input common */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* error border */
+.error {
+  border: 1px solid red;
+}
+
+/* error text – reduce gap */
+.error-text {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+  margin-bottom: 6px;   /* 👈 reduce gap */
+}
+
+/* role dropdown spacing */
+select.input {
+  margin-top: 10px;
+  margin-bottom: 12px;  /* 👈 button-ku gap */
+}
+
+/* create account button spacing */
+.login-card button {
+  margin-top: 10px;     /* 👈 dropdown-ku gap */
+  padding: 10px;
+}
+
+/* overall card compact */
+.login-card {
+  padding: 25px 28px;   /* 👈 top & bottom gap reduce */
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 42px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+  font-size: 16px;
+}
+
+.eye-icon:hover {
+  color: #000;
+}
+
+.input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.input.error {
+  border: 1px solid red;
+}
+
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin: 4px 0 6px;
+}
+
+.link {
+  cursor: pointer;
+  margin-top: 12px;
+  color: #0aa37f;
+  text-align: center;
+}
+
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  margin-bottom: 6px; /* gap kammi */
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.signup-eye {
+  font-size: 16px;  
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  
+}
+
+.eye-icon:hover {
+  color: #0aa37f;
+}
+
+
